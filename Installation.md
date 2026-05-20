@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-You need Python >=3.10 on your machine to install `polars-io-tools`.
+You need Python >=3.11 on your machine to install `polars-io-tools`.
 
 ## Install with `pip`
 
