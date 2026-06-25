@@ -11,6 +11,21 @@ Notes for editors:
 **Get Started**
 
 *   [Installation](Installation)
+*   [Getting Started](Getting-Started)
+
+**Guides**
+
+*   [Reading and Writing Data](Reading-and-Writing-Data)
+*   [Query Optimization](Query-Optimization)
+*   [Distributed Execution](Distributed-Execution)
+
+**Reference**
+
+*   [API Reference](API-Reference)
+*   [Concepts](Concepts)
+
+**Contribute**
+
 *   [Contributing](Contribute)
 *   [Development Setup](Local-Development-Setup)
 *   [Build from Source](Build-from-Source)
