@@ -38,8 +38,8 @@ result = (
 ```
 
 The dialect is detected from the ODBC connection, so the generated SQL matches your
-database. Pass `krb5=True` to use Kerberos authentication, and `fetch_size=` to control
-the batch size used when Polars does not request one.
+database. Pass `fetch_size=` to control the batch size used when Polars does not
+request one.
 
 ## Read from ClickHouse
 
