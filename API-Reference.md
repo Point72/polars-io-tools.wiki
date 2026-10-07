@@ -34,6 +34,12 @@ preserved and the two modes share the same cache keys. As in the default mode, a
 unfiltered select of a partitioned frame still queries the source once to discover
 partitions — constrain partitions with a predicate to avoid that re-query.
 
+Serialized cache callbacks from version 0.2.4 retain their historical lookup paths
+when loaded and re-serialized. Python and Polars versions must match. Newly created
+plans are not forward-compatible with older package releases. Restoring callbacks
+does not repair persisted entries corrupted by earlier null-partition bugs; those
+caches require rebuilding.
+
 ### `cache_parquet`
 
 ```python
@@ -342,7 +348,7 @@ over `[start_col, end_col]`. A range `[lo, hi]` pushes the overlap `start_col <=
 ### `concat_named`
 
 ```python
-concat_named(lf_dict, identifier_cols, *, log_explain=False, **kwargs) -> pl.LazyFrame
+concat_named(lf_dict, identifier_cols, *, log_explain=False, description=None, **kwargs) -> pl.LazyFrame
 ```
 
 Vertically concatenate frames keyed by identifier tuples, adding `identifier_cols`. A
